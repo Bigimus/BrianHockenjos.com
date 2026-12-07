@@ -22,7 +22,7 @@ function App() {
         <Route path='Experience' element={<ExperiencePage />} />
         <Route path='Contact' element={<ContactPage />} />
         <Route path="Home" element={<HomePage />} />
-        <Route path="Repair-Request-Form" element={<RepairRequestForm />} />
+        <Route path="RepairRequestForm" element={<RepairRequestForm />} />
       </Routes>
       <ToolBar />
     </Box>
