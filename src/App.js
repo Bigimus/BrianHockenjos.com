@@ -3,6 +3,7 @@ import HomePage from './Pages/HomePage';
 import NavBar from './Pages/Components/Navigation_Bar';
 import ExperiencePage from './Pages/ExperiencePage';
 import EducationPage from './Pages/EducationPage';
+import RepairRequestForm from './Pages/RepairRequestForm';
 import { Routes, Route } from 'react-router-dom';
 import ProjectPage from './Pages/ProjectPage';
 import ContactPage from './Pages/ContactPage';
