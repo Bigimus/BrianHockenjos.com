@@ -146,7 +146,7 @@ export const NavBar = ({}) => {
       default:
         setTitle("Welcome!");
     }
-  });
+  }, [location.pathname]);
 
   return (
     <Box>
