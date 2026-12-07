@@ -146,7 +146,7 @@ export const NavBar = ({}) => {
         setTitle("My Skills");
         break;
       case "/RepairRequestForm":
-        setTlte("Repair Request Form");
+        setTitle("Repair Request Form");
         break;
       default:
         setTitle("Welcome!");
