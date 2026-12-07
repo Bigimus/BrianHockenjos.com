@@ -20,6 +20,7 @@ import ContactSupport from "@mui/icons-material/ContactSupport";
 import TipsAndUpdates from "@mui/icons-material/TipsAndUpdates";
 import SchoolIcon from "@mui/icons-material/School";
 import BadgeIcon from "@mui/icons-material/Badge";
+import BuildIcon from "@mui/icons-material/Build";
 
 /* Local Imports */
 import "../../Styles/Components.css";
@@ -58,6 +59,7 @@ const NavList = ({ drawerHandler, drawerState }) => {
     BadgeIcon: BadgeIcon,
     TipsAndUpdates: TipsAndUpdates,
     ContactSupport: ContactSupport,
+    BuildIcon: BuildIcon
   };
   const nav = useNavigate();
 
